@@ -1,74 +1,34 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050914">
+  <meta name="description" content="Discord | coolbabyoff portfolio">
   <title>Discord | coolbabyoff</title>
+  <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body class="has-wallpaper" style="--wallpaper: url(./discord2.png);">
+  
   <div class="layout">
     <aside class="sidebar">
-      <div class="brand">coolbabyoff</div>
+      <a class="brand" href="./index.html">coolbabyoff</a>
       <div class="nav-label">Navigation</div>
-      <nav class="nav" aria-label="Navigation principale">
-        <a class="nav-link" href="./index.html"><span>⌂</span><span>Home</span></a>
-        <a class="nav-link" href="./about.html"><span>◈</span><span>About</span></a>
-        <a class="nav-link" href="agamesstudio.html">
-          <img src="./agamesstudio.png" alt="">
-          <span>AgamesStudio</span>
-        </a>
-        <a class="nav-link" href="android-in-rust.html">
-          <img src="./air.png" alt="">
-          <span>Android In Rust</span>
-        </a>
-        <a class="nav-link active" href="discord.html">
-          <img src="./discord.png" alt="">
-          <span>Discord</span>
-        </a>
-        <a class="nav-link" href="steam.html">
-          <img src="./steam.png" alt="">
-          <span>Steam</span>
-        </a>
-        <a class="nav-link" href="paypal.html">
-          <img src="./paypal.png" alt="">
-          <span>PayPal</span>
-        </a>
-        <a class="nav-link" href="roblox.html">
-          <img src="./roblox.png" alt="">
-          <span>Roblox</span>
-        </a>
-        <a class="nav-link" href="playstation.html">
-          <img src="./playstation.png" alt="">
-          <span>PlayStation Network</span>
-        </a>
-      </nav>
+      <nav class="nav" aria-label="Main navigation"><a class="nav-link" href="./index.html"><span aria-hidden="true">⌂</span><span>Home</span></a><a class="nav-link" href="./about.html"><span aria-hidden="true">◈</span><span>About</span></a><a class="nav-link" href="./agamesstudio.html"><img src="./agamesstudio.png" alt=""><span>AgamesStudio</span></a><a class="nav-link" href="./android-in-rust.html"><img src="./air.png" alt=""><span>Android In Rust</span></a><a class="nav-link" href="./aoslinux.html"><img src="./aoslinux.png" alt=""><span>AOSLinux</span></a><a class="nav-link active" href="./discord.html"><img src="./discord.png" alt=""><span>Discord</span></a><a class="nav-link" href="./steam.html"><img src="./steam.png" alt=""><span>Steam</span></a><a class="nav-link" href="./paypal.html"><img src="./paypal.png" alt=""><span>PayPal</span></a><a class="nav-link" href="./roblox.html"><img src="./roblox.png" alt=""><span>Roblox</span></a><a class="nav-link" href="./playstation.html"><img src="./playstation.png" alt=""><span>PlayStation Network</span></a></nav>
     </aside>
     <main>
       <section class="profile-card">
-        <img class="avatar" src="./profile.png" alt="Photo de profil de coolbabyoff">
+        <img class="avatar" src="./profile.png" alt="coolbabyoff profile picture">
         <h1 class="username">coolbabyoff</h1>
         <h2 class="page-title">Discord</h2>
-        <p class="description">Contact Me With Discord !</p>
-        <button class="open-link" type="button" id="copy-discord">Copier : coolbabyoff</button>
-        <div class="footer">Made with ♥</div>
+        <p class="description">Find me on Discord: coolbabyoff.</p>
+        <button class="open-link" type="button" data-copy="coolbabyoff">Copy: coolbabyoff</button>
+        <div class="footer">Made with <span aria-label="love">♥</span></div>
       </section>
     </main>
   </div>
-  <script>
-    const copyButton = document.querySelector("#copy-discord, #copy-psn");
-    if (copyButton) {
-      copyButton.addEventListener("click", async () => {
-        const value = copyButton.id === "copy-psn" ? "coolbabyofficiaL" : "coolbabyoff";
-        try {
-          await navigator.clipboard.writeText(value);
-          copyButton.textContent = "Copié !";
-        } catch {
-          copyButton.textContent = value;
-        }
-      });
-    }
-  </script>
+  <script src="./site.js" defer></script>
+  
 </body>
 </html>
