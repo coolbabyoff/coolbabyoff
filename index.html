@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050914">
+  <title>Home | coolbabyoff</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="has-wallpaper" style="--wallpaper: url(./wallpaper-new.webp);">
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">coolbabyoff</div>
+      <div class="nav-label">Navigation</div>
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link active" href="./index.html"><span>⌂</span><span>Home</span></a>
+        <a class="nav-link" href="./about.html"><span>◈</span><span>About</span></a>
+        <a class="nav-link" href="agamesstudio.html">
+          <img src="./agamesstudio.png" alt="">
+          <span>AgamesStudio</span>
+        </a>
+        <a class="nav-link" href="android-in-rust.html">
+          <img src="./air.png" alt="">
+          <span>Android In Rust</span>
+        </a>
+        <a class="nav-link" href="discord.html">
+          <img src="./discord.png" alt="">
+          <span>Discord</span>
+        </a>
+        <a class="nav-link" href="steam.html">
+          <img src="./steam.png" alt="">
+          <span>Steam</span>
+        </a>
+        <a class="nav-link" href="paypal.html">
+          <img src="./paypal.png" alt="">
+          <span>PayPal</span>
+        </a>
+        <a class="nav-link" href="roblox.html">
+          <img src="./roblox.png" alt="">
+          <span>Roblox</span>
+        </a>
+        <a class="nav-link" href="playstation.html">
+          <img src="./playstation.png" alt="">
+          <span>PlayStation Network</span>
+        </a>
+      </nav>
+    </aside>
+    <main>
+      <section class="profile-card">
+        <img class="avatar" src="./profile.png" alt="Photo de profil de coolbabyoff">
+        <h1 class="username">coolbabyoff</h1>
+        <h2 class="page-title">Home</h2>
+        <p class="description">Bienvenue sur mon espace personnel.</p>
+        
+        <div class="footer">Made with ♥</div>
+      </section>
+    </main>
+  </div>
+  <script>
+    const copyButton = document.querySelector("#copy-discord, #copy-psn");
+    if (copyButton) {
+      copyButton.addEventListener("click", async () => {
+        const value = copyButton.id === "copy-psn" ? "coolbabyofficiaL" : "coolbabyoff";
+        try {
+          await navigator.clipboard.writeText(value);
+          copyButton.textContent = "Copié !";
+        } catch {
+          copyButton.textContent = value;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
