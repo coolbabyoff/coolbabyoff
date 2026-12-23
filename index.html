@@ -54,7 +54,7 @@
       overflow: hidden;
     }
 
-    /* FLOATING PROJECT BUTTONS */
+    
 
     .floating-button {
       position: fixed;
@@ -101,7 +101,7 @@
       outline-offset: 4px;
     }
 
-    /* ENTER SCREEN */
+    
 
     #enter-screen {
       position: fixed;
@@ -141,7 +141,7 @@
       outline-offset: -8px;
     }
 
-    /* AUDIO PLAYER */
+    
 
     .audio-controls {
       position: fixed;
@@ -203,7 +203,7 @@
       cursor: pointer;
     }
 
-    /* PAGE HEADER */
+    
 
     .topbar {
       width: 100%;
@@ -216,7 +216,7 @@
       text-transform: uppercase;
     }
 
-    /* PROFILE */
+    
 
     .profile {
       width: 100%;
@@ -293,7 +293,7 @@
         0 0 24px rgba(37,145,255,.4);
     }
 
-    /* BIO */
+    
 
     .bio {
       width: 94%;
@@ -329,7 +329,7 @@
       font-weight: 700;
     }
 
-    /* LINKS */
+    
 
     .links {
       width: 94%;
@@ -430,7 +430,7 @@
       box-shadow: 0 0 22px rgba(255,76,39,.3);
     }
 
-    /* VISIT COUNTER */
+    
 
     .visit-counter {
       width: 94%;
@@ -472,7 +472,7 @@
       font-size: 11px;
     }
 
-    /* GOOGLE TRENDS */
+    
 
     #trends-widget {
       position: fixed;
@@ -577,7 +577,7 @@
       display: none;
     }
 
-    /* TOAST */
+    
 
     #toast {
       position: fixed;
@@ -605,7 +605,7 @@
       transform: translate(-50%,0);
     }
 
-    /* FOOTER */
+    
 
     .footer {
       margin-top: 42px;
@@ -618,7 +618,7 @@
       opacity: .8;
     }
 
-    /* ANIMATIONS */
+    
 
     @keyframes enter-pulse {
       0%, 100% {
@@ -644,7 +644,7 @@
       }
     }
 
-    /* MOBILE */
+    
 
     @media (max-width: 600px) {
       body {
@@ -773,7 +773,7 @@
 
 <body class="enter-locked">
 
-  <!-- PROJECT BUTTONS -->
+  
 
   <a href="https://coolbabyoff.github.io/cookiesclicker"
      class="floating-button cookie-clicker-button"
@@ -787,7 +787,7 @@
     GithubCart
   </a>
 
-  <!-- ENTER SCREEN -->
+  
 
   <div id="enter-screen"
        role="button"
@@ -796,7 +796,7 @@
     <span>CLICK TO ENTER</span>
   </div>
 
-  <!-- AUDIO -->
+  
 
   <div class="audio-controls">
     <button id="audio-toggle"
@@ -826,7 +826,7 @@
     <source src="./music.mp3" type="audio/mpeg">
   </audio>
 
-  <!-- GOOGLE TRENDS -->
+  
 
   <aside id="trends-widget"
          aria-label="Google Trends search interest">
@@ -848,7 +848,7 @@
 
     <div id="trends-chart">
 
-      <!-- IMPORTANT: The embed scripts are INSIDE the chart container. -->
+      
 
       <script
         src="https://ssl.gstatic.com/trends_nrtr/4630_RC01/embed_loader.js">
@@ -883,13 +883,13 @@
 
   </aside>
 
-  <!-- PAGE HEADER -->
+  
 
   <header class="topbar">
     Portfolio
   </header>
 
-  <!-- PROFILE -->
+  
 
   <main class="profile">
 
@@ -912,7 +912,7 @@
       </p>
     </section>
 
-    <!-- PROFILE LINKS -->
+    
 
     <nav class="links" aria-label="My contacts and profiles">
 
@@ -991,6 +991,21 @@
         <span class="link-action" aria-hidden="true">▣</span>
       </button>
 
+      <a class="link"
+         href="https://github.com/coolbabyoff/Android-In-Rust"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <img class="link-logo" src="./air.png" alt="">
+
+        <span class="link-copy">
+          <span class="link-title">Android In Rust <span aria-label="New project">[NEW]</span></span>
+          <span class="link-desc">Explore the Android In Rust project on GitHub</span>
+        </span>
+
+        <span class="link-action" aria-hidden="true">↗</span>
+      </a>
+
       <a class="link contact-button"
          href="https://www.curseforge.com/members/AgamesStudio/projects"
          target="_blank"
@@ -1010,7 +1025,7 @@
 
     </nav>
 
-    <!-- VISIT COUNTER -->
+    
 
     <section class="visit-counter" aria-label="Visit counter">
       <span class="visit-counter-label">Your visits</span>
@@ -1024,16 +1039,16 @@
 
   </main>
 
-  <!-- TOAST -->
+  
 
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <!-- MAIN JAVASCRIPT -->
+  
 
   <script>
     "use strict";
 
-    /* ELEMENTS */
+    
 
     const enterScreen = document.getElementById("enter-screen");
     const backgroundMusic = document.getElementById("background-music");
@@ -1043,7 +1058,7 @@
 
     let entering = false;
 
-    /* AUDIO */
+    
 
     backgroundMusic.volume = 0.5;
 
@@ -1136,7 +1151,7 @@
     backgroundMusic.addEventListener("pause", updateAudioButton);
     backgroundMusic.addEventListener("volumechange", updateAudioButton);
 
-    /* MAGNETIC NAME PLAQUE */
+    
 
     const magnetPlaque = document.querySelector(".name-plaque");
 
@@ -1230,7 +1245,7 @@
     window.addEventListener("blur", resetMagnet);
     window.addEventListener("resize", resetMagnet);
 
-    /* TOAST NOTIFICATIONS */
+    
 
     const toast = document.getElementById("toast");
     let toastTimer;
@@ -1246,7 +1261,7 @@
       }, 2300);
     }
 
-    /* COPY BUTTONS */
+    
 
     async function copyText(value, message) {
       try {
@@ -1288,7 +1303,7 @@
       });
     });
 
-    /* BROWSER-LOCAL VISIT COUNTER */
+    
 
     const visitCountElement =
       document.getElementById("visit-count");
@@ -1314,7 +1329,7 @@
       visitCountElement.textContent = "Unavailable";
     }
 
-    /* GOOGLE TRENDS COLLAPSE */
+    
 
     const trendsWidget =
       document.getElementById("trends-widget");
@@ -1342,7 +1357,7 @@
       );
     });
 
-    /* INITIALIZATION */
+    
 
     updateAudioButton();
 
