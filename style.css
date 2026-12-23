@@ -1,0 +1,78 @@
+:root {
+  color-scheme: dark;
+  --cyan: #38d9ff;
+  --blue: #258dff;
+  --panel: rgba(8, 15, 29, .78);
+  --line: rgba(73, 203, 255, .22);
+}
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #eefaff;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #050914;
+  background-image: linear-gradient(120deg, rgba(3,8,19,.78), rgba(3,10,24,.55));
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+body.has-wallpaper { background-image: linear-gradient(120deg, rgba(3,8,19,.80), rgba(3,10,24,.55)), var(--wallpaper); }
+.layout { min-height: 100vh; display: grid; grid-template-columns: 260px 1fr; }
+.sidebar {
+  position: fixed; inset: 0 auto 0 0; width: 260px; z-index: 5;
+  padding: 28px 18px; background: rgba(4, 9, 20, .84);
+  border-right: 1px solid var(--line); backdrop-filter: blur(20px);
+}
+.brand { padding: 4px 12px 28px; font-size: 13px; font-weight: 800; letter-spacing: .22em; color: var(--cyan); text-transform: uppercase; }
+.nav-label { margin: 14px 12px 12px; color: #71879e; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; }
+.nav { display: grid; gap: 7px; }
+.nav-link {
+  min-height: 48px; display: flex; align-items: center; gap: 13px;
+  padding: 9px 12px; border: 1px solid transparent; border-radius: 12px;
+  color: #c7d7e8; text-decoration: none; font-size: 13px; font-weight: 600;
+  transition: .2s ease; background: transparent;
+}
+.nav-link img { width: 25px; height: 25px; object-fit: contain; flex: 0 0 25px; }
+.nav-link:hover, .nav-link.active {
+  color: white; border-color: rgba(56,217,255,.28);
+  background: linear-gradient(100deg, rgba(25,145,220,.19), rgba(26,72,145,.10));
+  box-shadow: inset 3px 0 0 var(--cyan), 0 0 22px rgba(0,170,255,.08);
+}
+main { grid-column: 2; min-height: 100vh; display: grid; place-items: center; padding: 46px 34px; }
+.profile-card {
+  width: min(590px, 100%); padding: 46px 42px 38px; text-align: center;
+  border: 1px solid rgba(95,210,255,.24); border-radius: 26px;
+  background: rgba(5, 12, 27, .72); backdrop-filter: blur(18px);
+  box-shadow: 0 25px 90px rgba(0,0,0,.4), 0 0 55px rgba(0,153,255,.08);
+}
+.avatar {
+  width: 142px; height: 142px; display: block; margin: 0 auto 20px;
+  border-radius: 50%; object-fit: cover; border: 3px solid rgba(56,217,255,.8);
+  box-shadow: 0 0 0 8px rgba(56,217,255,.07), 0 0 35px rgba(0,166,255,.28);
+}
+.username { margin: 0; color: var(--cyan); font-size: clamp(30px, 5vw, 43px); letter-spacing: .04em; font-weight: 850; text-shadow: 0 0 24px rgba(56,217,255,.35); }
+.page-title { margin: 30px 0 12px; color: #fff; font-size: 19px; letter-spacing: .12em; text-transform: uppercase; }
+.description { max-width: 440px; margin: 0 auto; color: #b6c8d9; font-size: 14px; line-height: 1.8; }
+.open-link {
+  display: inline-flex; align-items: center; gap: 9px; margin-top: 25px;
+  padding: 12px 19px; border: 1px solid rgba(56,217,255,.4); border-radius: 10px;
+  color: #e8faff; background: rgba(25,143,210,.13); text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: .2s ease;
+}
+.open-link:hover { background: rgba(25,143,210,.27); box-shadow: 0 0 24px rgba(56,217,255,.15); transform: translateY(-2px); }
+.footer { margin-top: 35px; color: #647d96; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; }
+.mobile-brand { display: none; }
+@media (max-width: 760px) {
+  .layout { display: block; }
+  .sidebar { position: relative; width: 100%; inset: auto; padding: 16px 14px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .brand { padding: 3px 8px 14px; }
+  .nav-label { margin: 8px 8px; }
+  .nav { display: flex; overflow-x: auto; padding-bottom: 4px; }
+  .nav-link { flex: 0 0 auto; min-height: 42px; padding: 7px 10px; gap: 8px; }
+  .nav-link img { width: 20px; height: 20px; flex-basis: 20px; }
+  main { min-height: calc(100vh - 150px); padding: 28px 16px; }
+  .profile-card { padding: 34px 22px 28px; }
+  .avatar { width: 118px; height: 118px; }
+}
