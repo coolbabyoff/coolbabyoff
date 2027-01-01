@@ -1,44 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/about.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/agamesstudio.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/android-in-rust.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/aoslinux.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/discord.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/paypal.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/playstation.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/roblox.html</loc>
-    </url>
-
-    <url>
-        <loc>https://coolbabyoff.github.io/coolbabyoff/steam.html</loc>
-    </url>
-
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/about.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/agamesstudio.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/android-in-rust.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/aoslinux.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/discord.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/paypal.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/playstation.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/roblox.html</loc></url>
+  <url><loc>https://coolbabyoff.github.io/coolbabyoff/steam.html</loc></url>
 </urlset>
